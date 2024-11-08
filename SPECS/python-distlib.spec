@@ -2,16 +2,13 @@
 %bcond_without check
 
 Name:       python-distlib
-Version:    0.3.8
-Release:    3%{?dist}
+Version:    0.3.9
+Release:    1%{?dist}
 Summary:    Low-level components of distutils2/packaging, augmented with higher-level APIs
 
 License:    Python
 URL:        https://readthedocs.org/projects/distlib/
 Source0:    %pypi_source %{srcname} %{version}
-
-# Update representation of interpreter in test for Python 3.13.0
-Patch:      https://github.com/pypa/distlib/commit/1c08845b05.patch
 
 BuildArch:  noarch
 
@@ -71,6 +68,9 @@ export SKIP_ONLINE=1
 %doc README.rst
 
 %changelog
+* Fri Nov 08 2024 Joel Capitao <jcapitao@redhat.com> - 0.3.9-1
+- Update to 0.3.9
+
 * Fri Jul 19 2024 Fedora Release Engineering <releng@fedoraproject.org> - 0.3.8-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_41_Mass_Rebuild
 
